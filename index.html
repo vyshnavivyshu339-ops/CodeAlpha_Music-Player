@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>CodeAlpha Task 4 - Music Player</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="header">
+      <h1>Music Player</h1>
+      <p>CodeAlpha Task 4 - JavaScript Music Player</p>
+    </header>
+
+    <main class="music-app">
+
+      <!-- Music Player Card -->
+      <section class="player-card">
+
+        <div class="cover-wrapper">
+          <img src="images/cover1.jpg" alt="Song Cover" id="cover" />
+        </div>
+
+        <div class="song-details">
+          <h2 id="title">Dream Lights</h2>
+          <p id="artist">Meda Vyshnavi</p>
+        </div>
+
+        <!-- Progress Area -->
+        <div class="progress-area">
+          <div class="time-row">
+            <span id="currentTime">0:00</span>
+            <span id="duration">0:00</span>
+          </div>
+
+          <input type="range" id="progress" value="0" min="0" max="100" />
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+          <button id="prevBtn" class="control-btn">
+            <i class="fa-solid fa-backward-step"></i>
+          </button>
+
+          <button id="playBtn" class="play-btn">
+            <i class="fa-solid fa-play" id="playIcon"></i>
+          </button>
+
+          <button id="nextBtn" class="control-btn">
+            <i class="fa-solid fa-forward-step"></i>
+          </button>
+        </div>
+
+        <!-- Volume Control -->
+        <div class="volume-area">
+          <i class="fa-solid fa-volume-low"></i>
+          <input type="range" id="volume" value="70" min="0" max="100" />
+          <i class="fa-solid fa-volume-high"></i>
+        </div>
+
+        <!-- Autoplay -->
+        <div class="autoplay-row">
+          <label>
+            <input type="checkbox" id="autoplay" checked />
+            Autoplay next song
+          </label>
+        </div>
+
+        <!-- Audio Element -->
+        <audio id="audio"></audio>
+
+      </section>
+
+      <!-- Playlist Section -->
+      <section class="playlist-card">
+        <h2>Playlist</h2>
+
+        <ul class="playlist" id="playlist">
+          <!-- Songs will be added using JavaScript -->
+        </ul>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <p>Created by Meda Vyshnavi | CodeAlpha Internship</p>
+    </footer>
+
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

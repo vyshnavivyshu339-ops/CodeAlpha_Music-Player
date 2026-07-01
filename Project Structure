@@ -1,0 +1,18 @@
+Task-4-Music-Player/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+├── songs/
+│   ├── song1.mp3
+│   ├── song2.mp3
+│   ├── song3.mp3
+│   └── song4.mp3
+│
+└── images/
+    ├── cover1.jpg
+    ├── cover2.jpg
+    ├── cover3.jpg
+    └── cover4.jpg

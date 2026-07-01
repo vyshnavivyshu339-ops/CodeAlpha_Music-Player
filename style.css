@@ -1,0 +1,312 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e1b4b, #312e81, #7c3aed);
+  color: #fff;
+}
+
+/* Main Container */
+.container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.header h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #ddd6fe;
+  font-size: 15px;
+}
+
+/* App Layout */
+.music-app {
+  width: 100%;
+  max-width: 1050px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+/* Glassmorphism Cards */
+.player-card,
+.playlist-card {
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(18px);
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+/* Cover Image */
+.cover-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.cover-wrapper img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 24px;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.35);
+  transition: transform 0.4s ease;
+}
+
+.player-card.playing .cover-wrapper img {
+  animation: pulse 2.2s infinite ease-in-out;
+}
+
+/* Song Details */
+.song-details {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.song-details h2 {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.song-details p {
+  color: #ddd6fe;
+  font-size: 15px;
+}
+
+/* Progress */
+.progress-area {
+  margin-bottom: 25px;
+}
+
+.time-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #ede9fe;
+  margin-bottom: 8px;
+}
+
+input[type="range"] {
+  width: 100%;
+  height: 6px;
+  appearance: none;
+  background: #c4b5fd;
+  border-radius: 10px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 17px;
+  height: 17px;
+  background: #fff;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.9);
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 25px;
+}
+
+.control-btn,
+.play-btn {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 50%;
+  color: #312e81;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.control-btn {
+  width: 52px;
+  height: 52px;
+  font-size: 19px;
+}
+
+.play-btn {
+  width: 72px;
+  height: 72px;
+  font-size: 26px;
+  background: linear-gradient(135deg, #facc15, #fb7185);
+  color: #fff;
+  box-shadow: 0 12px 25px rgba(251, 113, 133, 0.45);
+}
+
+.control-btn:hover,
+.play-btn:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+/* Volume */
+.volume-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ede9fe;
+  margin-bottom: 20px;
+}
+
+/* Autoplay */
+.autoplay-row {
+  text-align: center;
+  color: #ede9fe;
+  font-size: 14px;
+}
+
+.autoplay-row input {
+  margin-right: 6px;
+}
+
+/* Playlist */
+.playlist-card h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.playlist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.playlist li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(255, 255, 255, 0.13);
+  padding: 13px;
+  border-radius: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.playlist li:hover {
+  background: rgba(255, 255, 255, 0.24);
+  transform: translateX(6px);
+}
+
+.playlist li.active {
+  background: #fff;
+  color: #312e81;
+}
+
+.playlist li img {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+.playlist-info h3 {
+  font-size: 16px;
+  margin-bottom: 3px;
+}
+
+.playlist-info p {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 35px;
+  color: #ddd6fe;
+  font-size: 14px;
+}
+
+/* Animation */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.035);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Tablet Responsive */
+@media (max-width: 900px) {
+  .music-app {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 500px) {
+  .container {
+    padding: 22px 14px;
+  }
+
+  .header h1 {
+    font-size: 32px;
+  }
+
+  .player-card,
+  .playlist-card {
+    padding: 22px;
+    border-radius: 22px;
+  }
+
+  .cover-wrapper img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .song-details h2 {
+    font-size: 22px;
+  }
+
+  .control-btn {
+    width: 48px;
+    height: 48px;
+  }
+
+  .play-btn {
+    width: 66px;
+    height: 66px;
+  }
+}
